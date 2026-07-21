@@ -7,6 +7,10 @@
 
 ## 📋 스터디 개요
 
+<p align="center">
+  <img src="./assets/terraform-architecture-diagram-1.png" alt="Terraform Study Architecture Diagram" width="700">
+</p>
+
 | 항목 | 내용 |
 |---|---|
 | **정원** | 최대 8명 (초과 시 운영이 어려워 인원 제한) |
